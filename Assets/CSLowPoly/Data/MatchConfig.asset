@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d5adf4f6f8bfa745bebd87fb5163332, type: 3}
+  m_Name: MatchConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CSLowPoly.MatchConfigSO
+  _maxPlayers: 4
+  _scoreLimit: 20
+  _matchDurationSeconds: 300
+  _respawnDelaySeconds: 3
+  _spawnProtectionSeconds: 2
+  _maxHealth: 100
+  _baseMoveSpeed: 6.4
+  _walkSpeedMultiplier: 0.56
+  _crouchSpeedMultiplier: 0.48
+  _groundAcceleration: 42
+  _groundFriction: 14
+  _airAcceleration: 12
+  _jumpVelocity: 5.6
+  _gravity: -17.5
+  _coyoteTimeSeconds: 0.1
+  _jumpBufferSeconds: 0.12
+  _standHeight: 1.8
+  _crouchHeight: 1.18
+  _standEyeHeight: 1.62
+  _crouchEyeHeight: 1.02
+  _crouchLerpSpeed: 14

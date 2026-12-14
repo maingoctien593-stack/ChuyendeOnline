@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 153baaafe269fba45b07a91b4a896422, type: 3}
+  m_Name: WD_USP
+  m_EditorClassIdentifier: Assembly-CSharp::CSLowPoly.WeaponDataSO
+  _weaponId: usp
+  _displayName: USP .45
+  _slotIndex: 0
+  _fireMode: 0
+  _weaponModelPrefab: {fileID: 919132149155446097, guid: 465343331ce7d35488bb121f7c1bd9f2, type: 3}
+  _fpArmsPrefab: {fileID: 919132149155446097, guid: 76561f154d4f67c45991b42c1248b953, type: 3}
+  _fpArmsLocalOffset: {x: 0, y: 0, z: 0}
+  _secondaryMeleeDamage: 85
+  _secondaryMeleeInterval: 0.85
+  _baseDamage: 34
+  _headshotMultiplier: 4
+  _limbMultiplier: 0.75
+  _maxRange: 120
+  _roundsPerMinute: 400
+  _magazineSize: 12
+  _maxReserveAmmo: 48
+  _reloadDuration: 2
+  _equipDuration: 0.35
+  _moveSpeedMultiplier: 1
+  _baseSpreadDeg: 0.18
+  _maxSpreadDeg: 3.2
+  _spreadPerShotDeg: 0.55
+  _spreadRecoveryPerSec: 7.5
+  _moveSpreadPenaltyDeg: 1.3
+  _jumpSpreadPenaltyDeg: 4.2
+  _crouchSpreadMultiplier: 0.55
+  _recoilPattern:
+  - {x: 0, y: 0.8}
+  - {x: 0.15, y: 1}
+  - {x: -0.15, y: 1.1}
+  _cameraPunchPitch: 1.1
+  _visualKickBack: 0.035
+  _visualKickUpDeg: 4.5
+  _supportsScope: 0
+  _scopeFov1: 30
+  _scopeFov2: 13
+  _scopeSensitivityMultiplier: 0.42
+  _unscopedSpreadPenaltyDeg: 0
+  _unscopeAfterShot: 1
+  _viewmodelOffset: {x: 0.15, y: -0.17, z: 0.36}
+  _viewmodelEuler: {x: 0, y: 180, z: 0}
+  _worldModelOffset: {x: 0.02, y: -0.02, z: 0.14}
+  _muzzleLocalOffset: {x: 0, y: 0.03, z: -0.58}
+  _audioBaseFreq: 135
+  _audioDecay: 0.16
+  _audioVolume: 0.65

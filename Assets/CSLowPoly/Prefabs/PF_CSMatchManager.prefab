@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6183300512370896774
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5112627522256983795}
+  - component: {fileID: 7753639805267985208}
+  - component: {fileID: 6802175573411843924}
+  m_Layer: 0
+  m_Name: PF_CSMatchManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5112627522256983795
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6183300512370896774}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7753639805267985208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6183300512370896774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1552182283, guid: e725a070cec140c4caffb81624c8c787, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fusion.Runtime.dll::Fusion.NetworkObject
+  SortKey: 2794076356
+  SendPriority: 1
+  EnableInterpolation: 1
+  Flags: 262146
+  NestedObjects: []
+  NetworkedBehaviours:
+  - {fileID: 6802175573411843924}
+  ForceRemoteRenderTimeframe: 0
+--- !u!114 &6802175573411843924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6183300512370896774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b195170a63e31b469b5a406ad3728f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CSLowPoly.CSMatchManager
+  _matchConfig: {fileID: 11400000, guid: b5b3faf73a5b29249b04449a074b0a95, type: 2}
+  _weaponDatabase: {fileID: 11400000, guid: 235d5025c4eba4b4fb3783a0581c0720, type: 2}
+  _ctSpawnPositions:
+  - {x: -3.2, y: 0.1, z: -18.5}
+  - {x: 3.2, y: 0.1, z: -18.5}
+  - {x: -6.2, y: 0.1, z: -19.2}
+  - {x: 6.2, y: 0.1, z: -19.2}
+  _tSpawnPositions:
+  - {x: -3.2, y: 0.1, z: 18.5}
+  - {x: 3.2, y: 0.1, z: 18.5}
+  - {x: -6.2, y: 0.1, z: 19.2}
+  - {x: 6.2, y: 0.1, z: 19.2}
+  _CTScore: 0
+  _TScore: 0
+  _IsMatchOver:
+    RawValue: 0
+  _WinningTeamByte: 0
